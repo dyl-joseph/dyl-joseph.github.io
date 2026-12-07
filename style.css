@@ -1,0 +1,82 @@
+:root {
+  --text: 249, 245, 254;
+  --h2-gap: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #1E1E1E;
+  color: rgb(var(--text));
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+main a {
+  color: #88E788;
+}
+
+/* Top bar */
+nav {
+  position: sticky;
+  top: 0;
+  background: #1E1E1E;
+  border-bottom: 1px solid rgba(var(--text), 0.15);
+  z-index: 10;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.15s;
+}
+
+nav a:hover,
+nav a.active {
+  opacity: 1;
+}
+
+/* Content */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  scroll-margin-top: 4rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: var(--h2-gap);
+}
+
+p + p {
+  margin-top: 0.4em;
+}
