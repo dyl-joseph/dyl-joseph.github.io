@@ -17,8 +17,9 @@ body {
   background: #1E1E1E;
   color: rgb(var(--text));
   font-family: "Times New Roman", Times, serif;
-  font-size: clamp(1.05rem, 0.9rem + 1.2vw, 1.3rem);
+  font-size: 17px;
   line-height: 1.6;
+  text-transform: lowercase;
 }
 
 a {
@@ -40,9 +41,10 @@ nav {
 
 nav ul {
   display: flex;
+  font-size: 16px;
   gap: 2rem;
   list-style: none;
-  max-width: 800px;
+  max-width: 600px;
   margin: 0 auto;
   padding: 1rem 1.5rem;
   flex-wrap: wrap;
@@ -82,7 +84,7 @@ nav li {
 
 /* Content */
 main {
-  max-width: 800px;
+  max-width: 600px;
   margin: 0 auto;
   padding: clamp(1.5rem, 6vw, 3rem) clamp(1rem, 4vw, 1.5rem);
 }
@@ -93,11 +95,24 @@ section {
 }
 
 h2 {
-  font-size: clamp(1.4rem, 1.1rem + 2vw, 1.8rem);
+  font-size: 1.4em;
   font-weight: 600;
   margin-bottom: var(--h2-gap);
 }
 
 p + p {
   margin-top: 0.4em;
+}
+
+/* Smaller screens: slightly smaller body text */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
 }
